@@ -5,8 +5,9 @@
 import { execSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
-import { ROOT, bandera, loadVideos, tokensArgs } from "./lib/common.mjs";
+import { ROOT, bandera, loadEnv, loadVideos, tokensArgs } from "./lib/common.mjs";
 
+loadEnv(); // lee REMOTION_BROWSER desde .env (lo usa remotion.config.ts)
 const tokens = tokensArgs();
 const todos = bandera(tokens, "todos");
 const videos = await loadVideos();

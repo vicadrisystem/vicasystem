@@ -7,8 +7,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { bundle } from "@remotion/bundler";
 import { openBrowser, renderStill, selectComposition } from "@remotion/renderer";
-import { ROOT, tokensArgs } from "./lib/common.mjs";
+import { ROOT, loadEnv, tokensArgs } from "./lib/common.mjs";
 
+loadEnv(); // lee REMOTION_BROWSER desde .env
 const id = tokensArgs()[0];
 if (!id) {
   console.error("Uso: npm run revisar -- <id-del-video>");
