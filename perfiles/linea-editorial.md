@@ -36,7 +36,10 @@ plantilla: false
 - **Luna (principal):** cuenta el cuento, vive el problema, descubre el valor y siempre cierra el video.
 - **Pelusa (secundario):** hace la pregunta del niño, se equivoca con ternura o acompaña a Luna. No habla en todas las escenas.
 - **Voz en off:** solo para pasar de una escena a otra ("Esa tarde…") o dar el repaso del valor. Máximo 1 línea por escena.
-- **Extras** (mamá, abuela): solo cuando la historia los necesita. Máximo 1–2 escenas por video.
+- **Extras** (rotan según el cuento; máximo 1–2 por video y solo si la historia los necesita):
+  **mama** (Mamá Coneja: cariño y reglas con ternura), **abuela** (cuenta recuerdos y consejos), **abuelo** (abuelo conejo, paciente y bromista),
+  **maestra** (Maestra Lola, una perrita que enseña en la escuela), **bruno** (perrito travieso, amigo de Luna que a veces se equivoca),
+  **rosita** (conejita vecina, tímida; sirve para cuentos de amistad e inclusión).
 - Una escena con una sola voz está bien.
 
 ## Variedad en pantalla
