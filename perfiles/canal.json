@@ -1,0 +1,35 @@
+{
+  "plantilla": true,
+  "nombre": "Ciencia de Bolsillo",
+  "handle": "@tucanal",
+  "handleHablado": "tu canal",
+  "lema": "CIENCIA DE BOLSILLO",
+  "idioma": "es-PE",
+  "redes": [
+    "TikTok",
+    "YouTube",
+    "Instagram"
+  ],
+  "cierre": {
+    "titulo": "SÍGUEME EN TODAS LAS REDES",
+    "recordatorio": "+ Sígueme",
+    "cursoPorDefecto": "Más en el próximo video"
+  },
+  "plataformas": {
+    "tiktok": {
+      "estilo": "agil"
+    },
+    "youtube": {
+      "estilo": "clase"
+    }
+  },
+  "fondos": {
+    "usar": "rotar",
+    "marca": {
+      "acento": "#FF5FA2",
+      "acento2": "#FFD23F",
+      "oscuro": "#130F18",
+      "claro": "#FFF1EA"
+    }
+  }
+}
