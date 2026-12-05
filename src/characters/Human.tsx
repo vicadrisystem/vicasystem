@@ -10,10 +10,10 @@ export type Glasses = "ninguno" | "rectangulares" | "redondos";
 export type Outfit = "blazer" | "polo" | "hoodie" | "camisa";
 export type Accessory = "ninguno" | "corbata" | "audifonos";
 
-export type Especie = "persona" | "perro";
+export type Especie = "persona" | "perro" | "conejo";
 
 export type HumanLook = {
-  /** "perro" = cabeza de perro (skin = pelaje, hair = orejas y mechón; ignora hairStyle y beard) */
+  /** "perro" = cabeza de perro (skin = pelaje, hair = orejas y mechón; ignora hairStyle y beard). "conejo" = cabeza de conejo con orejas largas (skin = pelaje, hair = orejas; accent = interior rosado de las orejas y nariz) */
   especie?: Especie;
   skin: string;
   hair: string;
@@ -120,7 +120,8 @@ export const Human: React.FC<HumanProps> = ({
   const beardC = look.beardColor ?? hair;
   const gl = look.glasses ?? "ninguno";
   const glC = look.glassesColor ?? "#0F0F0F";
-  const perro = look.especie === "perro";
+  const conejo = look.especie === "conejo";
+  const perro = look.especie === "perro" || conejo; // cabeza de animal (sin pelo ni barba)
   const accent = look.accent ?? "#C8F25A";
 
   const legL = walking ? Math.sin(f / 4) * 7 : 0;
@@ -237,6 +238,23 @@ export const Human: React.FC<HumanProps> = ({
         </g>
         <g transform={`rotate(${-8 - sway} 52 -180)`}>
           <Block x={46} y={-184} w={24} h={62} d={8} c={hair} />
+        </g>
+      </g>
+    );
+  };
+
+  const RabbitEars = () => {
+    const sway = Math.sin(f / 15 + seed) * 2.5;
+    const pink = look.accent ?? "#FFB3C7";
+    return (
+      <g>
+        <g transform={`rotate(${-5 + sway} -34 -186)`}>
+          <Block x={-48} y={-268} w={26} h={88} d={8} c={hair} />
+          <Block x={-42} y={-258} w={14} h={66} d={2} c={pink} />
+        </g>
+        <g transform={`rotate(${5 - sway} 34 -186)`}>
+          <Block x={22} y={-268} w={26} h={88} d={8} c={hair} />
+          <Block x={28} y={-258} w={14} h={66} d={2} c={pink} />
         </g>
       </g>
     );
@@ -409,12 +427,18 @@ export const Human: React.FC<HumanProps> = ({
     return (
       <g>
         <Beard />
-        {perro && (
+        {perro && !conejo && (
           <g>
             {/* hocico con nariz */}
             <Block x={-26} y={-136} w={52} h={30} d={12} c={shade(look.skin, 0.35)} />
             <rect x={-11} y={-136} width={22} height={11} rx={3} fill="#1A1414" />
             <rect x={-7} y={-134} width={6} height={3} fill="#fff" opacity={0.4} />
+          </g>
+        )}
+        {conejo && (
+          <g>
+            {/* naricita rosada */}
+            <rect x={-8} y={-134} width={16} height={9} rx={3} fill={look.accent ?? "#FF8FB1"} />
           </g>
         )}
         {mouth}
@@ -511,7 +535,7 @@ export const Human: React.FC<HumanProps> = ({
                 <Block x={-68} y={-156} w={16} h={30} d={6} c={accent} />
               </g>
             )}
-            {perro ? <DogEars /> : <Hair />}
+            {conejo ? <RabbitEars /> : perro ? <DogEars /> : <Hair />}
             <Face />
           </g>
           <Arm side="R" angle={ra} />

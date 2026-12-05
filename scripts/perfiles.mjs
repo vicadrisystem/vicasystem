@@ -33,7 +33,7 @@ export const OPCIONES = {
   outfit: ["blazer", "polo", "hoodie", "camisa"],
   accessory: ["ninguno", "corbata", "audifonos"],
   tipoSecundario: ["robot", "foco", "panda", "humano"],
-  especie: ["persona", "perro"],
+  especie: ["persona", "perro", "conejo"],
   base: ["orugas", "ruedas", "flotante"],
   estilo: ["agil", "clase"],
   fondos: ["rotar", "marca", "mezclar"],

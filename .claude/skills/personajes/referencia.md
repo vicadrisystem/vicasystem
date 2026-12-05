@@ -61,7 +61,7 @@ La voz por defecto de todos es `l1zE9xgNpUTaQCZzpNJa`. Se cambia sin editar el a
 
 | campo | obligatorio | opciones |
 |---|---|---|
-| `especie` | no | `persona` (por defecto) o `perro` (cabeza de perro con hocico y orejas caídas: `skin` = pelaje, `hair` = orejas y mechón; ignora `hairStyle` y `beard`) |
+| `especie` | no | `persona` (por defecto) `perro` (cabeza de perro con hocico y orejas caídas: `skin` = pelaje, `hair` = orejas y mechón; ignora `hairStyle` y `beard`) o `conejo` (orejas largas y naricita: `skin` = pelaje, `hair` = orejas, `accent` = interior de las orejas y nariz; ignora `hairStyle` y `beard`) |
 | `skin` | sí | color de piel |
 | `hair` | sí | color de pelo |
 | `hairStyle` | sí | `peinado` (volumen con raya al costado), `corto`, `rulos`, `cresta`, `largo` (melena a los lados), `calvo`, `mono` (moño arriba), `cola` (cola de caballo) |

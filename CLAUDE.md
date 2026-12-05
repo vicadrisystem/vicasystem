@@ -186,7 +186,7 @@ Iconos voxel (`icono`): doc, db, nube, chip, usuario, servidor, robot, app, cand
 - Secundario `cara`/`expresion`: neutral, feliz, sorprendido, enojado, pensando, cargando, error, triste, corazon
 - Secundario `brazos`: abajo, saludo, senalar, celebrar, sostener, escribir, explicar
 - Extras: las mismas caras del principal. Sus nombres están en `extras` de `perfiles/personajes.json`.
-- Una persona puede tener `especie: "perro"` (cabeza de perro): usa las mismas caras, gestos y ropa.
+- Una persona puede tener `especie: "perro"` (cabeza de perro) o `"conejo"` (orejas largas): usan las mismas caras, gestos y ropa.
 
 Los nombres reales de los personajes (para guiones y títulos) están en `perfiles/personajes.json`.
 
